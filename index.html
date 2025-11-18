@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Perfumaria</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            overflow-x: auto;
+            background: #222;
+            padding: 10px;
+        }
+
+        .menu button {
+            margin-right: 10px;
+            padding: 10px 18px;
+            background: #333;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+        }
+
+        .menu button:hover {
+            background: #555;
+            cursor: pointer;
+        }
+
+        .categoria {
+            display: none;
+            padding: 20px;
+        }
+
+        .produto {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .produto img {
+            width: 120px;
+            border-radius: 10px;
+        }
+
+        .preco {
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+            margin-top: 5px;
+        }
+    </style>
+
+    <script>
+        function mostrarCategoria(id){
+            document.querySelectorAll('.categoria').forEach(c => c.style.display = 'none');
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
+</head>
+
+<body>
+
+<header>Live Perfumaria</header>
+
+<div class="menu">
+    <button onclick="mostrarCategoria('oboticario')">O Boticário</button>
+    <button onclick="mostrarCategoria('natura')">Natura</button>
+    <button onclick="mostrarCategoria('eudora')">Eudora</button>
+    <button onclick="mostrarCategoria('avon')">Avon</button>
+    <button onclick="mostrarCategoria('jequiti')">Jequiti</button>
+</div>
+
+<!-- ===== CATEGORIA O BOTICARIO ===== -->
+<div id="oboticario" class="categoria">
+    <h2>O Boticário</h2>
+
+    <!-- EXEMPLO DE PRODUTO – você pode apagar ou duplicar -->
+    <div class="produto">
+        <img src="https://via.placeholder.com/120">
+        <h3>NOME DO PERFUME</h3>
+        <p class="preco">R$ PREÇO</p>
+    </div>
+
+</div>
+
+<!-- ===== CATEGORIA NATURA ===== -->
+<div id="natura" class="categoria">
+    <h2>Natura</h2>
+
+    <div class="produto">
+        <img src="https://via.placeholder.com/120">
+        <h3>NOME DO PERFUME</h3>
+        <p class="preco">R$ PREÇO</p>
+    </div>
+</div>
+
+<!-- ===== CATEGORIA EUDORA ===== -->
+<div id="eudora" class="categoria">
+    <h2>Eudora</h2>
+
+    <div class="produto">
+        <img src="https://via.placeholder.com/120">
+        <h3>NOME DO PERFUME</h3>
+        <p class="preco">R$ PREÇO</p>
+    </div>
+</div>
+
+<!-- ===== CATEGORIA AVON ===== -->
+<div id="avon" class="categoria">
+    <h2>Avon</h2>
+
+    <div class="produto">
+        <img src="https://via.placeholder.com/120">
+        <h3>NOME DO PERFUME</h3>
+        <p class="preco">R$ PREÇO</p>
+    </div>
+</div>
+
+<!-- ===== CATEGORIA JEQUITI ===== -->
+<div id="jequiti" class="categoria">
+    <h2>Jequiti</h2>
+
+    <div class="produto">
+        <img src="https://via.placeholder.com/120">
+        <h3>NOME DO PERFUME</h3>
+        <p class="preco">R$ PREÇO</p>
+    </div>
+</div>
+
+</body>
+</html>
